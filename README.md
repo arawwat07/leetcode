@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/arawwat07/leetcode/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/arawwat07/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/arawwat07/leetcode/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/arawwat07/leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/arawwat07/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/arawwat07/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/arawwat07/leetcode/tree/master/0088-merge-sorted-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/arawwat07/leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/arawwat07/leetcode/tree/master/0055-jump-game) |
 | [1903-largest-odd-number-in-string](https://github.com/arawwat07/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/arawwat07/leetcode/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/arawwat07/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/arawwat07/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/arawwat07/leetcode/tree/master/0055-jump-game) |
 | [0509-fibonacci-number](https://github.com/arawwat07/leetcode/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
